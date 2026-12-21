@@ -6,7 +6,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delete your data: The I Love Method™</title>
+<title>Delete your I Love Method account and data</title>
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="shared-site.css">
 <style>
@@ -14,9 +14,14 @@
   .legal p, .legal li { text-align:left; font-size:16px; line-height:1.8; }
   .legal h2 { text-align:left; font-size:22px; margin-top:36px; }
   .legal ul { margin: 0 0 16px 20px; color: var(--ivory-dim); font-weight:300; font-size:16px; line-height:1.8; }
+  .legal ol { margin: 0 0 16px 20px; color: var(--ivory-dim); font-weight:300; font-size:16px; line-height:1.8; }
   .legal .updated { text-align:center; font-size:13px; color:var(--text-sec); margin-bottom:40px; }
   .app-contact { margin-left:auto; color:var(--ivory-dim); text-decoration:none; font-size:14px; letter-spacing:0.04em; }
   .app-contact:hover { color:var(--gold); }
+  .langsw { text-align:center; font-size:14px; margin-bottom:28px; letter-spacing:0.02em; }
+  .langsw a { color:var(--ivory-dim); text-decoration:none; }
+  .langsw a:hover { color:var(--gold); }
+  .langsw a[aria-current] { color:var(--gold); }
 </style>
 </head>
 <body data-page="">
@@ -27,48 +32,28 @@
 <section class="hero-page" style="padding-bottom:0;">
   <div class="container">
     <div class="eyebrow">Legal</div>
-    <h1 style="font-size:clamp(28px,5vw,40px);">Delete your data:<br>The I Love Method™</h1>
+    <h1 style="font-size:clamp(26px,4.6vw,38px);text-align:center;text-wrap:balance;">Delete your <span style="display:inline-block;white-space:nowrap;">I Love Method</span> <span style="display:inline-block;white-space:nowrap;">account and data</span></h1>
   </div>
 </section>
 
 <section class="section legal">
   <div class="container">
-    <p class="updated">Last updated: October 30, 2026</p>
-
-    <p>This page explains how to delete your account and your data from The I Love Method™ app, operated by Faith St. (SASU), 420 chemin des Cambreniers, 06140 Vence, France.</p>
-
-    <h2>How to delete your account</h2>
-    <p>Write to <a href="mailto:contact@theilovemethod.com" style="color:var(--gold);">contact@theilovemethod.com</a> from the email address you use for your account, with the subject “Delete my account”. We delete your account and your data within 30 days and we confirm by email when it is done.</p>
-
-    <h2>What is deleted</h2>
-    <ul>
-      <li>Your account details: email address, name, year of birth, gender, country, language, time zone, and your preferred form of address.</li>
-      <li>Your questionnaire and check-in answers and your profile.</li>
-      <li>Your conversations with the AI Companion.</li>
-      <li>Your personalized scripts and audio.</li>
-      <li>Your voice recordings.</li>
-      <li>Your consent records and your AI usage record (counters only).</li>
-      <li>Your notification token, if you allowed notifications.</li>
-    </ul>
-
-    <h2>What is kept</h2>
-    <ul>
-      <li>Copies in backups and server logs, for up to seven days. Server logs may contain an account identifier, an IP address and request times.</li>
-      <li>Information that we are legally required or permitted to keep under applicable law.</li>
-      <li>Anonymous, aggregated statistics that cannot identify you.</li>
-    </ul>
-    <p>The AI services we use (Anthropic, OpenAI, ElevenLabs) may keep data for a limited period under their own terms, as explained in our <a href="/app-privacy" style="color:var(--gold);">Privacy Policy</a>.</p>
-
-    <h2>Delete only some of your data</h2>
-    <p>You can delete your voice recordings in the app, on the My Recordings screen. To ask us to delete other data without deleting your account, write to <a href="mailto:contact@theilovemethod.com" style="color:var(--gold);">contact@theilovemethod.com</a>.</p>
-
-    <h2>Contact</h2>
-    <p>Faith St., 420 chemin des Cambreniers, 06140 Vence, France. Email: <a href="mailto:contact@theilovemethod.com" style="color:var(--gold);">contact@theilovemethod.com</a>. See also our <a href="/app-privacy" style="color:var(--gold);">Privacy Policy</a>.</p>
+    <div class="langsw" dir="ltr"><a href="/delete-data" aria-current="page">English</a> · <a href="/delete-data-he" lang="he">עברית</a> · <a href="/delete-data-fr" lang="fr">Français</a></div>
+    <p>You can delete your account in two ways:</p>
+    <ol>
+    <li><strong>In the app:</strong> Profile → Delete My Account. Your deletion request is registered at once; the deletion of your data is then completed within 30 days, normally much sooner.</li>
+    <li><strong>By email:</strong> write to <a href="mailto:contact@theilovemethod.com" style="color:var(--gold);">contact@theilovemethod.com</a> from the email address of your account, with the subject "Delete my account". We complete the deletion within 30 days and confirm by email.</li>
+    </ol>
+    <p><strong>What is deleted:</strong> your account details; your questionnaire and check-in answers; your AI Companion conversations; your personalised scripts and audio; your voice recordings; reports you sent about AI-generated content, with the reply and any note; your listening history and listening dates; your notification settings; your account-linked consent choices.</p>
+    <p><strong>What we keep, and why:</strong> a minimal record that you gave or withdrew consent (which document, which version, when), kept for up to five years only to show that we respected your choices, then deleted; data the law requires us to keep; anonymous statistics that cannot identify you.</p>
+    <p><strong>Backups and logs:</strong> Copies in backups and server logs may be kept for up to seven days. During the controlled beta, backup copies older than 7 days are deleted by our backup job; if our backup computer is switched off or offline, they are deleted the next time the job runs.</p>
+    <p><strong>Other services:</strong> Anthropic, OpenAI and ElevenLabs process data for us as described in the Privacy Policy.</p>
+    <p><strong>Deleting part of your data:</strong> you can delete your voice recordings yourself in My Recordings. To delete other data without closing your account, write to <a href="mailto:contact@theilovemethod.com" style="color:var(--gold);">contact@theilovemethod.com</a>.</p>
   </div>
 </section>
 </main>
 
-<div id="app-footer" class="site-footer"><div class="footer-inner"><div><div class="footer-brand">The I Love Method™</div><div class="footer-tag">A foundation for lasting change — working with your mind, body, and emotions together.</div></div><div class="footer-col"><h4>Support</h4><a href="mailto:contact@theilovemethod.com">Contact</a></div><div class="footer-col"><h4>Legal</h4><a href="/app-privacy">Privacy Policy</a><a href="/delete-data">Delete Your Data</a><a href="/imprint.html">Imprint</a></div></div><div class="footer-bottom">© 2026 The I Love Method™ &nbsp;·&nbsp; All rights reserved</div><div class="footer-disclaimer">The I Love Method™ app is for personal development and educational purposes only. It is not a substitute for professional medical, psychological, or mental health treatment. If you are in immediate danger, call your local emergency services.</div></div>
+<div id="app-footer" class="site-footer"><div class="footer-inner"><div><div class="footer-brand">The I Love Method™</div><div class="footer-tag">A foundation for lasting change — working with your mind, body, and emotions together.</div></div><div class="footer-col"><h4>Support</h4><a href="mailto:contact@theilovemethod.com">Contact</a></div><div class="footer-col"><h4>Legal</h4><a href="/app-privacy">Privacy Policy</a><a href="/app-terms">Terms of Use</a><a href="/delete-data">Delete Your Data</a><a href="/imprint.html">Imprint</a></div></div><div class="footer-bottom">© 2026 The I Love Method™ &nbsp;·&nbsp; All rights reserved</div><div class="footer-disclaimer">The I Love Method™ app is for personal development and educational purposes only. It is not a substitute for professional medical, psychological, or mental health treatment. If you are in immediate danger, call your local emergency services.</div></div>
 <script src="shared-site.js"></script>
 </body>
 </html>
