@@ -474,7 +474,7 @@
      "The App – Waiting List" (double opt-in is set in Kit). Set KIT_FORM_ID once that form exists.
      Without JavaScript the button still opens an email to contact@theilovemethod.com. */
   (function () {
-    var KIT_FORM_ID = '';
+    var KIT_FORM_ID = '10365899';
     var PRIVACY_URLS = { en: '/privacy' }; /* he / fr are added when those pages are published */
     var lang = (document.documentElement.lang || 'en').slice(0, 2);
     var overlay = document.getElementById('wl-overlay');
@@ -523,6 +523,7 @@
       var data = new FormData();
       data.append('email_address', email);
       data.append('fields[first_name]', form.elements['fields[first_name]'].value.trim());
+      data.append('fields[language]', lang);
       data.append('fields[waitlist_consent]', 'Agreed ' + new Date().toISOString() + ' - launch news and updates about The I Love Method app, via waiting list form');
       var url = 'https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions';
       btn.disabled = true;
