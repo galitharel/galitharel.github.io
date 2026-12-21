@@ -16,13 +16,17 @@
   body[data-launch="live"] .when-pre { display: none !important; }
 
   .app-wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
-  .app-hero { padding: 140px 0 56px; }
+  .app-hero { padding: 140px 0 56px; overflow-x: clip; }
   .app-hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
   .app-hero h1 { text-align: left; text-wrap: balance; }
   .app-hero .eyebrow { text-align: left; }
   .app-hero .lead { text-align: left; margin-left: 0; margin-right: 0; max-width: 520px; }
   .app-hero .hero-sub { font-family: var(--serif); font-size: clamp(20px, 2.5vw, 26px); line-height: 1.35; color: #D8BF7F; text-align: left; max-width: 520px; margin: -4px 0 22px; font-weight: 400; text-wrap: balance; }
   .app-hero .hero-sub em { font-style: italic; }
+  .app-hero .hero-sub .sub-line { display: block; }
+  .app-hero-copy { position: relative; isolation: isolate; }
+  .app-hero-copy::before { content: ""; position: absolute; inset: -64px -72px; z-index: -1; pointer-events: none;
+    background: radial-gradient(closest-side at 50% 50%, rgba(6,6,6,0.68) 0%, rgba(6,6,6,0.55) 55%, rgba(6,6,6,0) 100%); }
   .app-hero .hero-note { font-size: 13px; color: var(--text-sec); margin-top: 18px; margin-bottom: 0; }
   .app-hero .cta-wrap { margin-top: 28px; }
 
@@ -87,8 +91,13 @@
   .app-links a:hover { color: var(--gold); }
 
   @media (max-width: 860px) {
-    .app-hero { padding-top: 120px; }
-    .app-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .app-hero { padding-top: 92px; padding-bottom: 40px; }
+    .app-hero-grid { grid-template-columns: 1fr; gap: 24px; }
+    .app-hero-copy::before { inset: -36px -32px; }
+    .app-hero .eyebrow { margin-bottom: 10px; }
+    .app-hero .lead { margin-bottom: 12px; line-height: 1.65; }
+    .app-hero .hero-sub { margin-bottom: 14px; }
+    .app-hero .cta-wrap { margin-top: 18px; }
     .app-hero h1, .app-hero .eyebrow, .app-hero .lead, .app-hero .hero-sub { text-align: center; margin-left: auto; margin-right: auto; }
     .app-hero .cta-wrap { justify-content: center; }
     .app-hero .hero-note { text-align: center; }
@@ -103,6 +112,7 @@
     .area h3 { min-height: 0; }
     .step { padding: 20px 18px; gap: 14px; }
     .btn { padding: 16px 32px; }
+    .app-hero .lead { font-size: 15.5px; }
   }
 </style>
 </head>
@@ -116,10 +126,10 @@
 <section class="app-hero">
   <div class="app-wrap">
     <div class="app-hero-grid">
-      <div>
+      <div class="app-hero-copy">
         <div class="eyebrow">Introducing The I Love Method™ App</div>
         <h1>Manifest the life you desire.</h1>
-        <p class="hero-sub">Personalised identity shift, redefined. <em>Become who you want to be.</em></p>
+        <p class="hero-sub"><span class="sub-line">Personalised identity shift, redefined.</span> <em class="sub-line">Become who you want to be.</em></p>
         <p class="lead">The I Love Method™ app is designed to help you close the gap between who you are today and who you truly are.</p>
         <p class="lead">Imagine feeling naturally confident. Feeling worthy of what you desire. Feeling supported. Feeling at ease with who you are and what is possible for you.</p>
         <p class="lead">Not just knowing these things intellectually, but genuinely experiencing them.</p>
