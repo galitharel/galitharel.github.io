@@ -65,9 +65,10 @@
   .voice-grid p { margin-bottom: 0; }
 
   .areas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 32px 0 8px; }
-  .area { padding: 22px 20px; border-top: 1px solid var(--gold); }
-  .area h3 { font-size: 20px; margin-bottom: 8px; display: flex; align-items: center; gap: 12px; }
-  .area-icon { width: 34px; height: 34px; flex-shrink: 0; }
+  .area { padding: 22px 16px; border-top: 1px solid var(--gold); display: flex; flex-direction: column; }
+  .area h3 { font-size: 18px; margin-bottom: 10px; display: flex; align-items: center; gap: 9px; min-height: 2.4em; line-height: 1.2; }
+  .nb { white-space: nowrap; }
+  .area-icon { width: 30px; height: 30px; flex-shrink: 0; }
   .area p { font-size: 13.5px; margin-bottom: 0; line-height: 1.65; }
 
   .support-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 32px; }
@@ -97,6 +98,7 @@
   }
   @media (max-width: 480px) {
     .areas { grid-template-columns: 1fr; }
+    .area h3 { min-height: 0; }
     .step { padding: 20px 18px; gap: 14px; }
     .btn { padding: 16px 32px; }
   }
@@ -254,16 +256,15 @@
   <div class="container-wide">
     <h2>What would you like to experience differently?</h2>
     <p style="text-align:center;">Your journey begins with what matters to you.</p>
-    <p style="text-align:center;">Choose the area of your life you would like to focus on.</p>
     <div class="areas">
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-money.png" alt="" width="34" height="34" loading="lazy">Money</h3><p>Feel at ease receiving and experiencing abundance.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-love.png" alt="" width="34" height="34" loading="lazy">Love</h3><p>Experience love, connection and openness.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-confidence.png" alt="" width="34" height="34" loading="lazy">Confidence</h3><p>Feel naturally confident being yourself.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-career.png" alt="" width="34" height="34" loading="lazy">Career</h3><p>Express your abilities and embrace possibilities.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-health.png" alt="" width="34" height="34" loading="lazy">Health</h3><p>Develop a more supportive connection with your body and wellbeing.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-peace.png" alt="" width="34" height="34" loading="lazy">Peace</h3><p>Experience greater inner calm and ease.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-creativity.png" alt="" width="34" height="34" loading="lazy">Creativity</h3><p>Feel free to express what is within you.</p></div>
-      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-family.png" alt="" width="34" height="34" loading="lazy">Family</h3><p>Experience connection, harmony and understanding.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-love.png" alt="" width="34" height="34" loading="lazy"><span>Love &amp; Relationships</span></h3><p>Experience love, connection and openness.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-money.png" alt="" width="34" height="34" loading="lazy"><span>Money &amp; Financial <span class="nb">Well-Being</span></span></h3><p>Feel at ease receiving and experiencing abundance.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-career.png" alt="" width="34" height="34" loading="lazy"><span>Career &amp; Fulfillment</span></h3><p>Express your abilities and embrace possibilities.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-confidence.png" alt="" width="34" height="34" loading="lazy"><span>Confidence &amp; <span class="nb">Self-Trust</span></span></h3><p>Feel naturally confident being yourself and trusting your choices.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-health.png" alt="" width="34" height="34" loading="lazy"><span>Health &amp; Body</span></h3><p>Develop a more supportive connection with your body and wellbeing.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-peace.png" alt="" width="34" height="34" loading="lazy"><span>Inner Peace &amp; <span class="nb">Well-Being</span></span></h3><p>Experience greater inner calm and emotional ease.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-creativity.png" alt="" width="34" height="34" loading="lazy"><span>Creativity &amp; <span class="nb">Self-Expression</span></span></h3><p>Feel free to express what is within you.</p></div>
+      <div class="glass area"><h3><img class="area-icon" src="/app-icons/icon-family.png" alt="" width="34" height="34" loading="lazy"><span>Family Relationships</span></h3><p>Experience connection, harmony and understanding.</p></div>
     </div>
     <p style="text-align:center;margin-top:24px;">As your journey develops, you may choose to introduce another area of your life when you feel ready and your personal development supports it.</p>
     <p class="statement">The choice is always yours.</p>
