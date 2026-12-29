@@ -238,6 +238,8 @@
 
     form .btn { width: 100%; margin-top: 6px; }
 
+    .consent-opt { display:flex; gap:10px; align-items:flex-start; text-align:left; font-size:13px; line-height:1.5; color:var(--ivory-dim); margin:4px 0 14px; cursor:pointer; }
+    .consent-opt input { width:auto; margin-top:3px; accent-color:#C9A84F; flex:none; }
     .form-note {
       text-align: center;
       font-size: 12px;
@@ -322,10 +324,11 @@
       <form action="https://app.kit.com/forms/9713686/subscriptions" method="post">
         <input type="text" name="fields[first_name]" placeholder="First name" required>
         <input type="email" name="email_address" placeholder="Email address" required>
+        <label class="consent-opt"><input type="checkbox" name="fields[marketing_consent]" value="Agreed - occasional insights and resources by email"> <span>Optional: I'd also like to receive occasional insights and resources from The I Love Method™ by email. I can unsubscribe at any time.</span></label>
         <button type="submit" class="btn">Send Me My Free Guide</button>
       </form>
 
-      <p class="form-note">Your guide will arrive in your inbox shortly. You'll also receive occasional insights and resources from The I Love Method™.<br>You can unsubscribe anytime.</p>
+      <p class="form-note">Your guide will arrive in your inbox shortly. You'll receive it whether or not you tick the box above.<br>See our <a href="/privacy" style="color:var(--gold);">Privacy Policy</a>.</p>
     </div>
   </div>
 </section>
