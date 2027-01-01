@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Affiliate Partners — The I Love Method™</title>
+  <meta name="description" content="Partner with The I Love Method™ and earn 50% commission introducing your audience to a new approach to personal transformation.">
+  <link rel="stylesheet" href="/fonts.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    :root {
+      --bg: #050505;
+      --ivory: #F4EFE7;
+      --ivory-dim: #C8BFB6;
+      --gold: #C9A84F;
+      --gold-border: rgba(201,168,79,0.45);
+      --card: rgba(18,15,10,0.72);
+      --text-sec: #8B8275;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      background-image: url('bokeh.png');
+      background-size: cover;
+      background-position: center top;
+      background-attachment: fixed;
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.52);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(5,4,2,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(201,168,79,0.15);
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-brand {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    section { position: relative; z-index: 1; }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      color: var(--ivory);
+      line-height: 1.2;
+    }
+
+    h1 { font-size: clamp(34px, 6vw, 52px); margin-bottom: 20px; text-align: center; }
+    h2 { font-size: clamp(26px, 4vw, 38px); margin-bottom: 24px; text-align: center; }
+
+    p {
+      font-size: 16px;
+      color: var(--ivory-dim);
+      line-height: 1.8;
+      font-weight: 300;
+      margin-bottom: 16px;
+    }
+
+    .gold-divider {
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 32px auto;
+      opacity: 0.7;
+    }
+
+    .glass {
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #080808;
+      font-family: var(--sans);
+      font-size: 15px;
+      font-weight: 600;
+      padding: 20px 52px;
+      border-radius: 100px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      box-shadow: 0 0 32px rgba(201,168,79,0.35);
+      transition: all 0.2s;
+    }
+
+    .btn:hover {
+      background: #dbb85a;
+      box-shadow: 0 0 48px rgba(201,168,79,0.5);
+      transform: translateY(-2px);
+    }
+
+    .btn-sub {
+      font-size: 12px;
+      color: var(--text-sec);
+      margin-top: 14px;
+      letter-spacing: 0.04em;
+      text-align: center;
+    }
+
+    .sunburst {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 24px;
+      display: block;
+      opacity: 0.5;
+      filter: drop-shadow(0 0 12px rgba(201,168,79,0.4));
+    }
+
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .check-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .check-gold {
+      color: var(--gold);
+      font-size: 14px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .check-text {
+      font-size: 16px;
+      color: var(--ivory-dim);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .hero {
+      padding: 120px 0 80px;
+      text-align: center;
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      color: var(--ivory-dim);
+      line-height: 1.85;
+      max-width: 540px;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    .mid-cta {
+      padding: 10px 0 60px;
+      text-align: center;
+    }
+
+    .feel-seen { padding: 60px 0; }
+
+    .feel-seen-close {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(20px, 3vw, 26px);
+      color: var(--gold);
+      text-align: center;
+      margin-top: 36px;
+      line-height: 1.5;
+    }
+
+    .reframe { padding: 60px 0; }
+
+    .reframe-card {
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .reframe-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(180deg, var(--gold), transparent);
+    }
+
+    .modules { padding: 60px 0; }
+
+    .modules-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .module-item {
+      padding: 22px 28px;
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 18px;
+      align-items: start;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .module-item::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(180deg, var(--gold), transparent);
+    }
+
+    .module-num {
+      font-family: var(--serif);
+      font-size: 32px;
+      color: var(--gold);
+      opacity: 0.7;
+      line-height: 1;
+      font-weight: 400;
+    }
+
+    .module-title {
+      font-family: var(--serif);
+      font-size: 19px;
+      color: var(--ivory);
+      margin-bottom: 5px;
+      line-height: 1.3;
+    }
+
+    .module-desc {
+      font-size: 14px;
+      color: var(--ivory-dim);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .receive { padding: 60px 0; }
+
+    .transformation { padding: 60px 0; }
+
+    .transform-card {
+      padding: 40px;
+    }
+
+    .transform-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 8px 0 28px;
+    }
+
+    .transform-item {
+      display: flex;
+      gap: 14px;
+      font-size: 16px;
+      color: var(--ivory-dim);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .transform-item .arrow { color: var(--gold); flex-shrink: 0; margin-top: 3px; }
+
+    .woman-section { padding: 60px 0; }
+
+    .woman-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 32px 0 16px;
+    }
+
+    @media (max-width: 520px) {
+      .woman-grid { grid-template-columns: 1fr; }
+    }
+
+    .woman-card {
+      padding: 28px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .woman-card.before { border-color: rgba(201,168,79,0.18); }
+    .woman-card.after { border-color: rgba(201,168,79,0.6); box-shadow: 0 0 24px rgba(201,168,79,0.1); }
+
+    .woman-label {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .woman-card.before .woman-label { color: var(--text-sec); }
+    .woman-card.after .woman-label { color: var(--gold); }
+
+    .woman-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .woman-list-item {
+      font-size: 14px;
+      line-height: 1.6;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .woman-card.before .woman-list-item { color: var(--text-sec); }
+    .woman-card.before .woman-list-item::before { content: '·'; position: absolute; left: 0; color: var(--text-sec); }
+    .woman-card.after .woman-list-item { color: var(--ivory); }
+    .woman-card.after .woman-list-item::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-size: 10px; top: 3px; }
+
+    .woman-close {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(17px, 3vw, 21px);
+      color: var(--ivory);
+      text-align: center;
+      line-height: 1.75;
+    }
+
+    .promise { padding: 40px 0 60px; }
+
+    .promise-card {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .about { padding: 60px 0; }
+
+    .about-card { padding: 40px; }
+
+    .about-photo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold-border);
+      display: block;
+      margin-bottom: 18px;
+    }
+
+    .about-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      color: var(--ivory);
+      margin-bottom: 4px;
+    }
+
+    .about-title {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .final-cta {
+      padding: 80px 0 100px;
+      text-align: center;
+    }
+
+    .price {
+      font-family: var(--serif);
+      font-size: 56px;
+      color: var(--ivory);
+      font-weight: 300;
+      margin-bottom: 6px;
+    }
+
+    .price-sub {
+      font-size: 13px;
+      color: var(--text-sec);
+      margin-bottom: 40px;
+      letter-spacing: 0.04em;
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid rgba(201,168,79,0.1);
+      font-size: 11px;
+      color: rgba(184,175,164,0.25);
+      letter-spacing: 0.06em;
+    }
+  
+    .container { max-width: 760px; }
+    .sec { padding: 56px 0; }
+    .lead { text-align:center; max-width:600px; margin:0 auto 28px; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:32px 0 28px; }
+    .three { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .stat { padding:28px 16px; text-align:center; }
+    .stat b { display:block; font-family:var(--serif); font-weight:400; font-size:48px; line-height:1.1; color:#D9BC70; }
+    .stat span { font-size:14px; color:var(--ivory-dim); }
+    .note { font-size:13px; line-height:1.7; color:#A89E90; text-align:center; margin:18px 0 0; }
+    .btn { padding:18px 44px; }
+    .pad { padding:32px; }
+    h3 { font-family:var(--serif); font-weight:500; font-size:24px; color:var(--ivory); margin-bottom:10px; line-height:1.25; }
+    .terms { width:100%; border-collapse:collapse; font-size:15px; }
+    .terms th,.terms td { text-align:left; padding:14px 12px; border-bottom:1px solid rgba(201,168,79,.2); color:var(--ivory-dim); font-weight:300; }
+    .terms th { color:var(--gold); font-weight:500; font-size:13px; }
+    .terms tr:last-child td { border-bottom:0; }
+    .terms td:first-child { color:var(--ivory); font-weight:500; }
+    details { border-bottom:1px solid rgba(201,168,79,.25); }
+    summary { cursor:pointer; padding:20px 0; font-family:var(--serif); font-size:22px; color:var(--ivory); }
+    summary:focus-visible,.copy:focus-visible,.btn:focus-visible,a:focus-visible { outline:2px solid #D9BC70; outline-offset:3px; }
+    .swipe { white-space:pre-wrap; font-size:15px; line-height:1.75; color:var(--ivory-dim); font-weight:300; padding:20px; background:rgba(0,0,0,.45); border-radius:14px; margin-bottom:14px; font-family:var(--sans); }
+    .copy { background:none; border:1px solid var(--gold-border); color:#D9BC70; border-radius:100px; padding:10px 22px; font:500 13px var(--sans); cursor:pointer; margin-bottom:22px; }
+    .kit { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; align-items:end; }
+    .kit a { color:#D9BC70; font-size:13px; text-align:center; text-decoration:none; }
+    .kit img { width:100%; height:auto; display:block; border:1px solid var(--gold-border); border-radius:12px; margin-bottom:10px; }
+    .mods { list-style:none; }
+    .mods li { display:flex; justify-content:space-between; gap:16px; padding:13px 0; border-bottom:1px solid rgba(201,168,79,.18); color:var(--ivory-dim); font-size:15px; font-weight:300; }
+    .mods li span:last-child { color:#A89E90; white-space:nowrap; }
+    footer { color:#A89E90; } footer a { color:#A89E90; }
+    .pad .checklist { margin:0; }
+    .pad h3 + .checklist { margin-top:14px; }
+    .benefits { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:36px; border-top:1px solid rgba(201,168,79,.3); border-bottom:1px solid rgba(201,168,79,.3); }
+    .benefits div { padding:20px 10px; font-size:14px; line-height:1.55; color:var(--ivory); text-align:center; }
+    .lk { color:#D9BC70; font-size:15px; display:inline-block; padding:8px 0; }
+    .soon { display:inline-block; font-size:13px; color:#A89E90; }
+    #join { scroll-margin-top:70px; }
+    @media (max-width:620px){ .three,.kit{grid-template-columns:1fr;} .kit a{max-width:260px;margin:0 auto;} .rules{grid-template-columns:1fr;} .benefits{grid-template-columns:1fr 1fr;} .benefits div{padding:16px 2px; font-size:13px;} .stat b{font-size:36px;} .pad{padding:24px 20px;} .terms thead{display:none;} .terms tr{display:block;padding:14px 0;border-bottom:1px solid rgba(201,168,79,.2);} .terms td{display:flex;justify-content:space-between;gap:16px;border:0;padding:5px 0;} .terms td::before{content:attr(data-l);color:#A89E90;} .terms td:first-child::before{content:"";display:none;} }
+</style>
+</head>
+<body>
+<nav><span class="nav-brand">The I Love Method™</span></nav>
+<section class="hero" style="padding-bottom:40px"><div class="container">
+<svg class="sunburst" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+      <g transform="translate(40,40)" stroke="#C9A84C" stroke-width="0.7" opacity="0.8">
+        <line x1="3" y1="0" x2="35" y2="0"/><line x1="2.6" y1="1.5" x2="30.3" y2="17.5"/><line x1="2.1" y1="2.1" x2="14.1" y2="14.1"/><line x1="1.5" y1="2.6" x2="17.5" y2="30.3"/><line x1="0" y1="3" x2="0" y2="35"/><line x1="-1.5" y1="2.6" x2="-17.5" y2="30.3"/><line x1="-2.1" y1="2.1" x2="-14.1" y2="14.1"/><line x1="-2.6" y1="1.5" x2="-30.3" y2="17.5"/><line x1="-3" y1="0" x2="-35" y2="0"/><line x1="-2.6" y1="-1.5" x2="-30.3" y2="-17.5"/><line x1="-2.1" y1="-2.1" x2="-14.1" y2="-14.1"/><line x1="-1.5" y1="-2.6" x2="-17.5" y2="-30.3"/><line x1="0" y1="-3" x2="0" y2="-35"/><line x1="1.5" y1="-2.6" x2="17.5" y2="-30.3"/><line x1="2.1" y1="-2.1" x2="14.1" y2="-14.1"/><line x1="2.6" y1="-1.5" x2="30.3" y2="-17.5"/>
+      </g>
+    </svg>
+<h1>Inspire transformation.<br>Earn with purpose.</h1>
+<p class="hero-sub">Partner with The I Love Method™ and introduce your audience to a new approach to personal transformation.</p>
+<div class="two"><div class="glass stat"><b>50%</b><span>Affiliate commission</span></div><div class="glass stat"><b>≈ $90</b><span>Per qualifying Digistore24 sale*</span></div></div>
+<a href="#join" class="btn">Become an Affiliate Partner</a>
+<p class="note">*Example for a $198 Digistore24 sale without VAT. The 50% is calculated after taxes and the platform’s fee, so the amount varies by platform and country and isn’t guaranteed.</p>
+<div class="benefits"><div>50% commission<br>on eligible sales</div><div>Premium<br>digital course</div><div>Ready-to-use<br>promotional materials</div><div>Complimentary course<br>access for selected partners</div></div>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Why this course is different</h2>
+<p class="lead">Many people have tried affirmations, manifestation or mindset work and still return to the same patterns. The I Love Method™ doesn't ask them to push harder. It gives them a gentler way to work with the beliefs they want to change.</p>
+<div class="glass pad"><div class="checklist"><div class="check-item"><div class="check-gold">✓</div><div class="check-text"><strong>It works with resistance.</strong> The course treats it as information, not as failure.</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text"><strong>It focuses on identity, not just mindset.</strong> The method guides participants in experiencing the feelings, thoughts and choices associated with who they desire to be, helping that way of being become more familiar and natural through daily practice.</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text"><strong>It is structured.</strong> One new lesson opens each day for 30 days, with about 15–20 minutes of practice.</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text"><strong>It is complete.</strong> 30 guided lessons, video training across 6 modules and interactive workbooks.</div></div></div></div>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Who it's for</h2>
+<p class="lead">A good fit if your audience cares about personal growth, self-love, manifestation, mindset, journaling or conscious living.</p>
+<div class="glass pad"><div class="checklist"><div class="check-item"><div class="check-gold">✓</div><div class="check-text">People who have done the inner work and still feel something is missing</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text">People who know who they want to become, but feel pulled back</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text">People who want to understand themselves instead of judging themselves</div></div></div></div>
+<p class="note">Ideal partners: coaches, content creators, bloggers, podcasters, newsletter writers, and yoga or meditation teachers.</p>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Inside the course</h2>
+<div class="glass pad"><ul class="mods"><li><span>1. The Foundation</span><span>Days 1–3</span></li><li><span>2. Choosing Your Belief</span><span>Days 4–7</span></li><li><span>3. The Full Bridge</span><span>Days 8–14</span></li><li><span>4. The Daily Rhythm</span><span>Days 15–21</span></li><li><span>5. When Resistance Returns</span><span>Days 22–25</span></li><li><span>6. The Becoming Week</span><span>Days 26–30</span></li></ul></div>
+<p class="note">Would you like to see it before you recommend it? Write to us about complimentary partner access:<br><a href="mailto:contact@theilovemethod.com?subject=Affiliate%20partner%20access" style="color:#D9BC70">contact@theilovemethod.com</a></p>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Commission and terms</h2>
+<div class="glass pad"><table class="terms"><thead><tr><th>Platform</th><th>Course price</th><th>Commission</th><th>Example per sale</th><th>Refund period</th></tr></thead><tbody>
+<tr><td>Digistore24</td><td data-l="Course price">$198</td><td data-l="Commission">50%</td><td data-l="Example per sale">≈ $90</td><td data-l="Refund period">60 days</td></tr>
+<tr><td>CopeCart Europe</td><td data-l="Course price">€198 + VAT</td><td data-l="Commission">50%</td><td data-l="Example per sale">≈ €90</td><td data-l="Refund period">14 days</td></tr>
+<tr><td>CopeCart US</td><td data-l="Status" colspan="4">Opening soon</td></tr>
+</tbody></table></div>
+<p class="note">The examples are estimates. Your commission is calculated after taxes and the platform’s fee. It’s tracked and paid by the platform you choose, under its own terms. Refunded sales don't earn commission.</p>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Ready-to-send emails</h2>
+<p class="lead">Use them as they are, or make them sound like you. Add your name and affiliate link where you see brackets. Keep the affiliate note above the link, and use the third email that matches your platform, because the price and refund period differ.</p>
+<details open><summary>Email 1 · The question</summary><div class="swipe">Subject: Why affirmations can feel like lying to yourself
+
+Hi [Name],
+
+Have you ever repeated "I am confident" or "I am abundant" and heard a voice inside answer, "No, you're not"?
+
+That voice isn't proof that you're failing. It's resistance, and it's worth listening to.
+
+I'd like to share The I Love Method™ with you, a 30-day online course created by Galit. Instead of repeating words you don't believe yet, you learn to build a bridge towards them, one small step at a time.
+
+One new lesson opens each day, with video training, guided exercises and a workbook you fill in as you go.
+
+You can read more about it here.
+(Affiliate link: if you join through it, I receive a commission at no extra cost to you.)
+[YOUR AFFILIATE LINK]
+
+[Your name]</div><button class="copy" type="button">Copy text</button></details><details><summary>Email 2 · What makes it different</summary><div class="swipe">Subject: You don't have to fight yourself to change
+
+Hi [Name],
+
+Most personal development asks you to push harder: think better, do more, stop doubting.
+
+The I Love Method™ begins somewhere else. Instead of fighting an old thought, you learn a simple redirect: notice it, take a breath, and choose love.
+
+And instead of jumping straight to "I am", you cross a bridge in three stages: first the thought, then the feeling, then "I love". Each stage gives your mind and body time to catch up.
+
+It takes about 15 to 20 minutes a day, for 30 days. Every lesson stays open, so you can go back to it whenever you like.
+
+If you've done a lot of inner work and still return to the same patterns, this may speak to you.
+(Affiliate link: if you join through it, I receive a commission at no extra cost to you.)
+[YOUR AFFILIATE LINK]
+
+[Your name]</div><button class="copy" type="button">Copy text</button></details><details><summary>Email 3 · The invitation (Digistore24 links)</summary><div class="swipe">Subject: 30 days, one small step at a time
+
+Hi [Name],
+
+If you've been thinking about The I Love Method™, here is what you get:
+
+- 30 guided daily lessons
+- Video training across 6 modules
+- Interactive workbooks and journaling exercises
+- One new lesson each day, and every lesson stays open
+
+The course is $198 as a one-time payment, with a 60-day money-back guarantee.
+
+Is it for everyone? No. It asks for 15 to 20 minutes a day and some honesty with yourself. If that sounds right for you, you can start today.
+(Affiliate link: if you join through it, I receive a commission at no extra cost to you.)
+[YOUR AFFILIATE LINK]
+
+[Your name]</div><button class="copy" type="button">Copy text</button></details><details><summary>Email 3 · The invitation (CopeCart Europe links)</summary><div class="swipe">Subject: 30 days, one small step at a time
+
+Hi [Name],
+
+If you've been thinking about The I Love Method™, here is what you get:
+
+- 30 guided daily lessons
+- Video training across 6 modules
+- Interactive workbooks and journaling exercises
+- One new lesson each day, and every lesson stays open
+
+The course is €198 plus VAT as a one-time payment, with a 14-day money-back guarantee.
+
+Is it for everyone? No. It asks for 15 to 20 minutes a day and some honesty with yourself. If that sounds right for you, you can start today.
+(Affiliate link: if you join through it, I receive a commission at no extra cost to you.)
+[YOUR AFFILIATE LINK]
+
+[Your name]</div><button class="copy" type="button">Copy text</button></details>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Social media</h2>
+<div class="kit"><a href="affiliate-kit/ilm-square.jpg" download><img src="affiliate-kit/ilm-square.jpg" alt="Square image: You don't have to fight yourself to change" width="1080" height="1080">Square · download</a>
+<a href="affiliate-kit/ilm-story.jpg" download><img src="affiliate-kit/ilm-story.jpg" alt="Story image: Train the feeling. Everything else follows." width="1080" height="1920">Story · download</a>
+<a href="affiliate-kit/ilm-banner.jpg" download><img src="affiliate-kit/ilm-banner.jpg" alt="Banner with the course name" width="1860" height="800">Banner · download</a></div>
+<div style="margin-top:28px"><details><summary>Caption 1</summary><div class="swipe">#ad Ever said an affirmation and felt your whole body say "no"?
+
+That's not failure. That's information.
+
+The I Love Method™ is a 30-day course that teaches you to work with that feeling instead of fighting it.
+
+[YOUR AFFILIATE LINK]</div><button class="copy" type="button">Copy text</button></details><details><summary>Caption 2</summary><div class="swipe">#ad You don't have to hate who you were to become who you are becoming.
+
+30 days. One lesson a day. 15 to 20 minutes.
+
+The I Love Method™, by Galit:
+[YOUR AFFILIATE LINK]</div><button class="copy" type="button">Copy text</button></details><details><summary>Caption 3</summary><div class="swipe">#ad When an old thought shows up, try this from The I Love Method™:
+
+1. Notice it, without judging
+2. Take one breath
+3. Choose love: say "I love…" and move towards a thought that feels warmer
+
+Save this for the next time you need it.
+
+[YOUR AFFILIATE LINK]</div><button class="copy" type="button">Copy text</button></details></div>
+</div></section>
+
+<section class="sec"><div class="container">
+<h2>Please promote with care</h2>
+<div class="two rules" style="margin-top:0"><div class="glass pad"><h3>Please do</h3><div class="checklist"><div class="check-item"><div class="check-gold">✓</div><div class="check-text">Say that it’s an affiliate link before people reach it</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text">Share your own honest experience</div></div><div class="check-item"><div class="check-gold">✓</div><div class="check-text">Describe the course as personal development</div></div></div></div>
+<div class="glass pad"><h3>Please don't</h3><div class="checklist"><div class="check-item"><div class="check-gold">×</div><div class="check-text">Promise results or a guaranteed transformation</div></div><div class="check-item"><div class="check-gold">×</div><div class="check-text">Make medical or therapeutic claims</div></div><div class="check-item"><div class="check-gold">×</div><div class="check-text">Invent testimonials, send spam or pretend to be us</div></div></div></div></div>
+</div></section>
+
+<section class="sec"><div class="container"><div class="glass about-card">
+<img src="galit-profile.jpg" alt="Galit" class="about-photo"><div class="about-name">Galit</div><div class="about-title">Creator of The I Love Method™</div>
+<p>I spent years meditating, attending Vipassana retreats, studying, and doing the inner work. I was changing. But every time I tried to create a new belief or identity, something inside still resisted.</p>
+<p>Until I discovered the missing piece: <em>the problem wasn't me.</em> I was missing the foundation that allows change to become safe.</p>
+<p style="margin-bottom:0">The I Love Method™ is that foundation.</p></div></div></section>
+
+<section class="sec" id="join" style="padding-bottom:90px"><div class="container">
+<h2>Become a partner</h2>
+<p class="lead">Choose the platform that suits you and your audience. It's where you get your personal link and your commission.</p>
+<div class="three">
+<div class="glass pad"><h3>Digistore24</h3><p>For an international audience. This link connects you to the course, whether or not you already have an account.</p><a class="lk" href="https://www.digistore24.com/signup/713770/">Join on Digistore24</a></div>
+<div class="glass pad"><h3>CopeCart Europe</h3><p>For a European audience. Sign in or register, open the marketplace and search for our vendor name, <strong>FaithSt</strong>. The course comes straight up, and you can ask to promote it. We approve each request.</p><a class="lk" href="https://copecart.com/users/sign_up">Register on CopeCart Europe</a></div>
+<div class="glass pad"><h3>CopeCart US</h3><p>For an American audience. Partnerships here aren’t open yet.</p><span class="soon">Opening soon</span></div></div>
+<p class="note">Questions, or need something for your audience? Write to <a style="color:#D9BC70" href="mailto:contact@theilovemethod.com?subject=Affiliate%20partnership">contact@theilovemethod.com</a></p>
+</div></section>
+<footer>© <span id="y">2027</span> The I Love Method™ &nbsp;·&nbsp; <a href="/imprint">Imprint</a> &nbsp;·&nbsp; <a href="/privacy">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms">Terms</a><br>This course is for personal development and educational purposes only. It is not a substitute for professional medical, psychological, or mental health treatment.</footer>
+<script>
+document.getElementById('y').textContent=Math.max(2027,new Date().getFullYear());
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.previousElementSibling.textContent;function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy text'},1800)}function sel(){var r=document.createRange();r.selectNodeContents(b.previousElementSibling);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy'}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,sel);else sel()})});
+</script>
+</body></html>
